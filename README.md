@@ -29,8 +29,8 @@ You're also meant to do the Div. 4 virtual contests any time after Step 6.
 
 | Step | Focus | Problems |
 |---|---|---|
-| 1 |  | 0 |
-| 2 |  | 0 |
+| 1 | Setup: compiler, VS Code, Competitive Companion | 0 |
+| 2 | C++ basics: types, input and output, fast I/O | 0 |
 | 3 | C++ syntax by re-solving easy problems you know | 8 |
 | 4 | Reading input fast, strings, vectors, and thinking about time limits | 16 |
 | 5 | Complete search: try every option when the input is small | 7 |
