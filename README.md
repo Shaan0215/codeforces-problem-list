@@ -9,6 +9,7 @@ A step-by-step competitive programming plan that takes you from C++ basics throu
 - **358 problems and contests** in order, grouped into 50 steps. Each step starts with a short reading assignment.
 - **What each problem teaches**, written next to its name.
 - **A USACO level for each problem**: Pre-Bronze (warm-up), Bronze, Silver or Gold.
+- **Separate progress for each person**, plus a code to move it to another device.
 - **Ticks** that mark a problem done. Your progress bar and the next unsolved problem update as you go.
 - **Filters** for step, site, USACO level and To do/Done, plus search by name or topic.
 
@@ -88,7 +89,8 @@ You're also meant to do the Div. 4 virtual contests any time after Step 6.
 
 ## Notes
 
-- Your ticks are saved in your browser (localStorage). They don't sync between devices, and clearing site data erases them.
+- Each person gets their own saved progress. Pick a name under "Whose progress" or add a new person. Progress is kept in that browser (localStorage), so clearing site data erases it.
+- To move progress to another device, open "Move progress to another device", copy your code, then paste it on the other device and press Load.
 - USACO levels follow the topic order of the [USACO Guide](https://usaco.guide). Ratings are Codeforces difficulty.
 - Steps 1–31 come from my original spreadsheet. Steps 32–50 were added later, and their CSES and USACO problem numbers haven't been checked against those sites yet.
 - The whole site is one file, `index.html`, with no build step. GitHub Pages serves it from the `main` branch.
