@@ -8,7 +8,8 @@ A step-by-step competitive programming plan that takes you from C++ basics throu
 
 - **358 problems and contests** in order, grouped into 50 steps. Each step starts with a short reading assignment.
 - **What each problem teaches**, written next to its name.
-- **A USACO level for each problem**: Pre-Bronze (warm-up), Bronze, Silver or Gold.
+- **Ordered by difficulty.** Each problem is a little harder than the last, and each lesson comes before the problems that use it.
+- **A USACO level for each problem**: Bronze, Silver or Gold.
 - **Progress saved on your device.** Everyone starts with a blank list.
 - **Ticks** that mark a problem done. Your progress bar and the next unsolved problem update as you go.
 - **Filters** for step, site, USACO level and To do/Done, plus search by name or topic.
@@ -24,7 +25,7 @@ Problems by site: Codeforces 174, CSES 113, USACO 50, AtCoder 21.
 | Gold | 24–42 | DP (knapsack, grids, LIS, bitmask, range, trees), DSU, shortest paths, topological sort, MST, number theory, Fenwick and segment trees, Euler tour, hashing. Ends with real Gold problems and 3 mocks. |
 | Strong Gold | 43–50 | Harder DP, SCC, Euler paths, LCA, segment trees that store more, 13 past Gold problems, Codeforces 1700–2200, and 6 Gold mocks. |
 
-You're also meant to do the Div. 4 virtual contests any time after Step 6.
+The Div. 4 virtual contests come between Bronze and Silver.
 
 ### Every step
 
@@ -32,44 +33,44 @@ You're also meant to do the Div. 4 virtual contests any time after Step 6.
 |---|---|---|
 | 1 | Setup: compiler, VS Code, Competitive Companion | 0 |
 | 2 | C++ basics: types, input and output, fast I/O | 0 |
-| 3 | C++ syntax by re-solving easy problems you know | 8 |
-| 4 | Reading input fast, strings, vectors, and thinking about time limits | 16 |
-| 5 | Complete search: try every option when the input is small | 7 |
-| 6 | Mixed practice on CSES Introductory, then your first virtual contest | 18 |
-| 7 | Sorting as a tool: once sorted, many problems become a scan | 14 |
-| 8 | set, multiset and map for lookups and counting | 12 |
-| 9 | Stacks, queues and priority queues | 10 |
-| 10 | Recursion, backtracking and divide and conquer | 10 |
-| 11 | Simulation, casework and ad hoc reasoning | 10 |
-| 12 | Bronze mock contest | 4 |
-| 13 | Review of Bronze brute force | 5 |
-| 14 | Modeling problems as graphs; connected components | 9 |
-| 15 | DFS and BFS: flood fill, shortest paths, bipartite checks | 10 |
-| 16 | Trees: depth, subtree sizes, DFS with state | 9 |
-| 17 | Prefix sums and difference arrays | 15 |
-| 18 | Two pointers, sliding windows and binary search on the answer | 17 |
-| 19 | Greedy with sorting and custom comparators | 11 |
-| 20 | Silver review | 6 |
-| 21 | Silver mock 1 | 3 |
-| 22 | Intro to dynamic programming | 12 |
-| 23 | Silver mock 2 | 3 |
-| 24 | Gold: harder 1D DP | 6 |
-| 25 | Gold: knapsack DP | 5 |
-| 26 | Gold: DP on grids and two strings | 5 |
-| 27 | Gold: longest increasing subsequence | 3 |
-| 28 | Gold: disjoint set union | 3 |
+| 3 | C++ syntax by re-solving easy problems you know | 50 |
+| 4 | Reading input fast, strings, vectors, and thinking about time limits | 4 |
+| 5 | Complete search: try every option when the input is small | 1 |
+| 6 | Mixed practice on CSES Introductory, then your first virtual contest | 12 |
+| 7 | Sorting as a tool: once sorted, many problems become a scan | 9 |
+| 8 | set, multiset and map for lookups and counting | 15 |
+| 9 | Stacks, queues and priority queues | 1 |
+| 10 | Recursion, backtracking and divide and conquer | 6 |
+| 11 | Simulation, casework and ad hoc reasoning | 7 |
+| 12 | Bronze mock contest | 1 |
+| 13 | Review of Bronze brute force | 28 |
+| 14 | Modeling problems as graphs; connected components | 7 |
+| 15 | DFS and BFS: flood fill, shortest paths, bipartite checks | 2 |
+| 16 | Trees: depth, subtree sizes, DFS with state | 1 |
+| 17 | Prefix sums and difference arrays | 4 |
+| 18 | Two pointers, sliding windows and binary search on the answer | 7 |
+| 19 | Greedy with sorting and custom comparators | 44 |
+| 20 | Silver review | 9 |
+| 21 | Silver mock 1 | 1 |
+| 22 | Intro to dynamic programming | 1 |
+| 23 | Silver mock 2 | 11 |
+| 24 | Gold: harder 1D DP | 1 |
+| 25 | Gold: knapsack DP | 1 |
+| 26 | Gold: DP on grids and two strings | 1 |
+| 27 | Gold: longest increasing subsequence | 1 |
+| 28 | Gold: disjoint set union | 14 |
 | 29 | Gold: Dijkstra and Floyd-Warshall | 3 |
-| 30 | Gold: topological sort and DP on DAGs | 5 |
-| 31 | Gold: minimum spanning trees | 2 |
+| 30 | Gold: topological sort and DP on DAGs | 4 |
+| 31 | Gold: minimum spanning trees | 6 |
 | 32 | Gold: modular arithmetic, fast exponentiation, combinatorics | 7 |
-| 33 | Gold: bitmask DP | 3 |
+| 33 | Gold: bitmask DP | 2 |
 | 34 | Gold: range (interval) DP | 3 |
 | 35 | Gold: DP on trees and rerooting | 4 |
 | 36 | Gold: Fenwick tree and segment tree (point update, range query) | 5 |
 | 37 | Gold: Euler tour of a tree and subtree/path queries | 3 |
 | 38 | Gold: monotonic stack/deque and sliding windows with sets | 4 |
 | 39 | Gold: string hashing | 3 |
-| 40 | Gold: cycles, path counting and harder shortest paths | 4 |
+| 40 | Gold: cycles, path counting and harder shortest paths | 6 |
 | 41 | Gold: real USACO Gold problems | 7 |
 | 42 | Gold mocks | 3 |
 | 43 | Strong Gold: harder DP | 10 |
